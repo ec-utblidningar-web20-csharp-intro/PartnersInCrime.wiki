@@ -25,10 +25,12 @@ XX h
 ```
 
 ## Bug report
+```
 Hur kan man återskapa buggen:
 
 Bildbevis:
 
 Lösningsförslag:
+```
 
 
