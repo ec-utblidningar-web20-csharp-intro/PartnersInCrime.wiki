@@ -12,21 +12,21 @@ Welcome to the PartnersInCrime wiki!
 
 # Issue templates
 ## User Story
-###Varför:
+### Varför:
 För att XXX
 
-###Hur:
+### Hur:
 Börja med att kolla på XXX
 Använd XXX framework
 
-###Tidsestimering: (h)
+### Tidsestimering: (h)
 XX h
 
 ## Bug report
-###Hur kan man återskapa buggen:
+### Hur kan man återskapa buggen:
 
-###Bildbevis:
+### Bildbevis:
 
-###Lösningsförslag:
+### Lösningsförslag:
 
 
