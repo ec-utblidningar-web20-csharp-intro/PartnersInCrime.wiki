@@ -10,7 +10,7 @@ Welcome to the PartnersInCrime wiki!
 * Anteckna eventuella buggar till nästa sprint
 * Minst en kollega har dubbelkollat lösningen
 
-###Issue templates
+### Issue templates
 ## User Story
 Varför:
 För att XXX
@@ -22,7 +22,7 @@ Använd XXX framework
 Tidsestimering: (h)
 XX h
 
-##Bug report
+## Bug report
 Hur kan man återskapa buggen:
 
 Bildbevis:
