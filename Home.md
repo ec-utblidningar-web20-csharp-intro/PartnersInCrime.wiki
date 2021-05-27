@@ -23,10 +23,10 @@ Använd XXX framework
 XX h
 
 ## Bug report
-### Hur kan man återskapa buggen:
+Hur kan man återskapa buggen:
 
-### Bildbevis:
+Bildbevis:
 
-### Lösningsförslag:
+Lösningsförslag:
 
 
