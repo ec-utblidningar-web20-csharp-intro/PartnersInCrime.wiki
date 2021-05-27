@@ -14,14 +14,14 @@ Welcome to the PartnersInCrime wiki!
 
 ## User Story
 ```
-### Varför:
+Varför:
 För att XXX
 
-### Hur:
+Hur:
 Börja med att kolla på XXX
 Använd XXX framework
 
-### Tidsestimering: (h)
+Tidsestimering: (h)
 XX h
 ```
 
