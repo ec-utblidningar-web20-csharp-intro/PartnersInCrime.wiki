@@ -11,8 +11,9 @@ Welcome to the PartnersInCrime wiki!
 * Minst en kollega har dubbelkollat lösningen
 
 # Issue templates
-```
+
 ## User Story
+```
 ### Varför:
 För att XXX
 
