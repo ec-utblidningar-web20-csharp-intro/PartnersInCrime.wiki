@@ -7,6 +7,7 @@ Welcome to the PartnersInCrime wiki!
 * Rimlig - Den ska gå att klara av i en sprint
 
 ## Definition of Done (när en issue klar)
+* Funktionellt, måste inte vara snyggt. No Errors.
 * Anteckna eventuella buggar till nästa sprint
 * Minst en kollega har dubbelkollat lösningen
 
